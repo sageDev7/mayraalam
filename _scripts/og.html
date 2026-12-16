@@ -1,0 +1,35 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@600&family=Lora:wght@600&family=Figtree:wght@600;700&display=swap" rel="stylesheet">
+<style>
+html,body{margin:0;width:1200px;height:1200px;overflow:hidden}
+*{box-sizing:border-box}
+body{position:relative;color:#fff;font-family:"Figtree",sans-serif;padding:0 104px;display:flex;flex-direction:column;justify-content:center;
+ background:radial-gradient(70% 55% at 88% 8%,rgba(214,182,125,.18),transparent 65%),radial-gradient(60% 50% at 0% 100%,rgba(30,64,98,.5),transparent 70%),linear-gradient(160deg,#16304A 0%,#0C1B2B 55%,#08131F 100%)}
+.trama{position:absolute;inset:0;opacity:.08;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='64'%3E%3Cpath d='M8 60V30a20 20 0 0 1 40 0v30' fill='none' stroke='%23D6B67D' stroke-width='1.2'/%3E%3C/svg%3E") 0 0/84px 96px;
+ -webkit-mask:radial-gradient(70% 60% at 15% 25%,#000 10%,transparent 70%)}
+/* 43 detrás del bloque, a la derecha, encastrado con el texto */
+.n43{position:absolute;right:70px;top:50%;transform:translateY(-52%);font:600 640px/.8 "Lora",serif;color:transparent;-webkit-text-stroke:2px rgba(214,182,125,.28);letter-spacing:-.03em}
+.blk{position:relative}
+.eb{font-weight:700;font-size:24px;letter-spacing:.34em;text-transform:uppercase;color:#D6B67D}
+.linea{width:84px;height:2px;background:#D6B67D;margin:34px 0 38px}
+h1{margin:0;font:600 124px/1 "EB Garamond",serif}
+h2{margin:40px 0 0;font:600 62px/1.14 "Lora",serif;display:inline-block}
+h2 span{display:block;font-size:.84em;color:#D6B67D}
+.art{margin-top:30px;font-weight:700;font-size:19px;letter-spacing:.32em;text-transform:uppercase;color:rgba(214,182,125,.85)}
+.sep{height:1px;margin:56px 0 34px;background:linear-gradient(90deg,rgba(214,182,125,.6),rgba(214,182,125,.08))}
+.srv{list-style:none;margin:0;padding:0;display:flex;gap:44px;font-weight:600;font-size:25px;color:rgba(255,255,255,.88)}
+.srv li{display:flex;align-items:center;gap:14px}
+.srv li::before{content:"";width:8px;height:8px;background:#D6B67D;transform:rotate(45deg)}
+</style></head><body>
+<div class="trama"></div>
+<div class="n43">43</div>
+<div class="blk">
+  <div class="eb">Abogada previsional · Mendoza</div>
+  <div class="linea"></div>
+  <h1>Dra. Mayra Alam</h1>
+  <h2>Derecho al amparo.<span>Justicia rápida y eficaz.</span></h2>
+  <div class="art">Constitución Nacional · Art. 43</div>
+  <div class="sep"></div>
+  <ul class="srv"><li>Jubilaciones</li><li>Pensiones</li><li>Amparos de salud</li></ul>
+</div>
+</body></html>

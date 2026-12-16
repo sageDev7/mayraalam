@@ -1,0 +1,14 @@
+{
+  "sitio": "Dra. Mayra Alam · Abogada",
+  "titulo_corto": "Dra. Mayra Alam",
+  "responsable": "la Dra. Mayra Alam",
+  "domicilio": "Sarmiento 199, Ciudad de Mendoza",
+  "email": "alam.estudiojuridico@hotmail.com",
+  "telefono": "+54 9 261 300-9093",
+  "persona": "nosotros",
+  "formulario": false,
+  "terceros": ["<b>Google Maps</b>, que muestra el mapa con la ubicación del estudio."],
+  "btn": "btn-dark",
+  "theme_color": "#0A1724",
+  "css": {"fondo": "#fff", "fondo_hero": "var(--bg-alt)", "texto_hero": "var(--dark)", "acento": "var(--accent)", "muted": "var(--muted)", "titulos": "var(--head)"}
+}
